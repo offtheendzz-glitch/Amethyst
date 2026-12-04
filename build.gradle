@@ -1,4 +1,5 @@
 
+
 plugins {
     id 'java'
 }
@@ -8,12 +9,15 @@ version = '2.0.0'
 
 repositories {
     mavenCentral()
+
     maven {
         url = 'https://repo.papermc.io/repository/maven-public/'
     }
+
     maven {
         url = 'https://repo.extendedclip.com/content/repositories/placeholderapi/'
     }
+
     maven {
         url = 'https://jitpack.io'
     }
