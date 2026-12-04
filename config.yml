@@ -1,0 +1,11 @@
+settings:
+  storage: YAML
+  starting-balance: 0
+  top-size: 10
+kill-reward:
+  enabled: true
+  tokens: 10
+  same-victim-cooldown-seconds: 300
+  daily-limit: 500
+  deny-worlds: []
+  same-world-only: true

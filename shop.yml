@@ -1,0 +1,188 @@
+# Add/edit entries freely. For plugin items, use give-command.
+# %player% is replaced with the buyer's name. Command runs as console.
+categories:
+  tools:
+    name: '&bTools'
+    icon: IRON_PICKAXE
+  amethyst:
+    name: '&dAmethyst Tools'
+    icon: AMETHYST_SHARD
+  special:
+    name: '&6Special'
+    icon: NETHER_STAR
+  gear:
+    name: '&cGear'
+    icon: DIAMOND_CHESTPLATE
+items:
+  diamond:
+    category: special
+    material: DIAMOND
+    amount: 1
+    price: 100
+    name: '&b&lDiamond'
+    lore: ['&7Vật phẩm đổi bằng Token']
+  golden_apple:
+    category: special
+    material: GOLDEN_APPLE
+    amount: 1
+    price: 250
+    name: '&6&lGolden Apple'
+    lore: ['&7Vật phẩm đặc biệt của ENDMC']
+  netherite_chestplate:
+    category: gear
+    material: NETHERITE_CHESTPLATE
+    amount: 1
+    price: 500
+    name: '&c&lPremium Chestplate'
+    lore: ['&7Trang bị cao cấp']
+
+# Full AmethystTools set: 7 tiers x pickaxe/shovel/axe = 21 tools.
+# The command syntax is verified from AmethystTools 2.0 command registration:
+# /amethysttools give <tier> <tool> <player>
+  amethyst_wooden_pickaxe:
+    category: amethyst
+    material: WOODEN_PICKAXE
+    amount: 1
+    price: 300
+    name: '&dAmethyst Wooden Pickaxe'
+    give-command: 'amethysttools give wooden pickaxe %player%'
+  amethyst_wooden_shovel:
+    category: amethyst
+    material: WOODEN_SHOVEL
+    amount: 1
+    price: 300
+    name: '&dAmethyst Wooden Shovel'
+    give-command: 'amethysttools give wooden shovel %player%'
+  amethyst_wooden_axe:
+    category: amethyst
+    material: WOODEN_AXE
+    amount: 1
+    price: 300
+    name: '&dAmethyst Wooden Axe'
+    give-command: 'amethysttools give wooden axe %player%'
+  amethyst_stone_pickaxe:
+    category: amethyst
+    material: STONE_PICKAXE
+    amount: 1
+    price: 600
+    name: '&dAmethyst Stone Pickaxe'
+    give-command: 'amethysttools give stone pickaxe %player%'
+  amethyst_stone_shovel:
+    category: amethyst
+    material: STONE_SHOVEL
+    amount: 1
+    price: 600
+    name: '&dAmethyst Stone Shovel'
+    give-command: 'amethysttools give stone shovel %player%'
+  amethyst_stone_axe:
+    category: amethyst
+    material: STONE_AXE
+    amount: 1
+    price: 600
+    name: '&dAmethyst Stone Axe'
+    give-command: 'amethysttools give stone axe %player%'
+  amethyst_iron_pickaxe:
+    category: amethyst
+    material: IRON_PICKAXE
+    amount: 1
+    price: 1200
+    name: '&dAmethyst Iron Pickaxe'
+    give-command: 'amethysttools give iron pickaxe %player%'
+  amethyst_iron_shovel:
+    category: amethyst
+    material: IRON_SHOVEL
+    amount: 1
+    price: 1200
+    name: '&dAmethyst Iron Shovel'
+    give-command: 'amethysttools give iron shovel %player%'
+  amethyst_iron_axe:
+    category: amethyst
+    material: IRON_AXE
+    amount: 1
+    price: 1200
+    name: '&dAmethyst Iron Axe'
+    give-command: 'amethysttools give iron axe %player%'
+  amethyst_copper_pickaxe:
+    category: amethyst
+    material: COPPER_PICKAXE
+    amount: 1
+    price: 1600
+    name: '&dAmethyst Copper Pickaxe'
+    give-command: 'amethysttools give copper pickaxe %player%'
+  amethyst_copper_shovel:
+    category: amethyst
+    material: COPPER_SHOVEL
+    amount: 1
+    price: 1600
+    name: '&dAmethyst Copper Shovel'
+    give-command: 'amethysttools give copper shovel %player%'
+  amethyst_copper_axe:
+    category: amethyst
+    material: COPPER_AXE
+    amount: 1
+    price: 1600
+    name: '&dAmethyst Copper Axe'
+    give-command: 'amethysttools give copper axe %player%'
+  amethyst_golden_pickaxe:
+    category: amethyst
+    material: GOLDEN_PICKAXE
+    amount: 1
+    price: 2000
+    name: '&dAmethyst Golden Pickaxe'
+    give-command: 'amethysttools give golden pickaxe %player%'
+  amethyst_golden_shovel:
+    category: amethyst
+    material: GOLDEN_SHOVEL
+    amount: 1
+    price: 2000
+    name: '&dAmethyst Golden Shovel'
+    give-command: 'amethysttools give golden shovel %player%'
+  amethyst_golden_axe:
+    category: amethyst
+    material: GOLDEN_AXE
+    amount: 1
+    price: 2000
+    name: '&dAmethyst Golden Axe'
+    give-command: 'amethysttools give golden axe %player%'
+  amethyst_diamond_pickaxe:
+    category: amethyst
+    material: DIAMOND_PICKAXE
+    amount: 1
+    price: 3500
+    name: '&dAmethyst Diamond Pickaxe'
+    give-command: 'amethysttools give diamond pickaxe %player%'
+  amethyst_diamond_shovel:
+    category: amethyst
+    material: DIAMOND_SHOVEL
+    amount: 1
+    price: 3500
+    name: '&dAmethyst Diamond Shovel'
+    give-command: 'amethysttools give diamond shovel %player%'
+  amethyst_diamond_axe:
+    category: amethyst
+    material: DIAMOND_AXE
+    amount: 1
+    price: 3500
+    name: '&dAmethyst Diamond Axe'
+    give-command: 'amethysttools give diamond axe %player%'
+  amethyst_netherite_pickaxe:
+    category: amethyst
+    material: NETHERITE_PICKAXE
+    amount: 1
+    price: 6000
+    name: '&dAmethyst Netherite Pickaxe'
+    give-command: 'amethysttools give netherite pickaxe %player%'
+  amethyst_netherite_shovel:
+    category: amethyst
+    material: NETHERITE_SHOVEL
+    amount: 1
+    price: 6000
+    name: '&dAmethyst Netherite Shovel'
+    give-command: 'amethysttools give netherite shovel %player%'
+  amethyst_netherite_axe:
+    category: amethyst
+    material: NETHERITE_AXE
+    amount: 1
+    price: 6000
+    name: '&dAmethyst Netherite Axe'
+    give-command: 'amethysttools give netherite axe %player%'

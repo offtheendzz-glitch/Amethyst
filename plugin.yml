@@ -1,0 +1,17 @@
+name: ENDMC-Token-Premium
+version: '2.0.0'
+main: site.hynel.token.HynelToken
+api-version: '26.3'
+softdepend: [Vault, PlaceholderAPI, AmethystTools]
+author: ENDMC
+description: ENDMC Token Premium with configurable shop, PvP rewards and Vault exchange.
+commands:
+  token:
+    description: ENDMC Token main command
+    usage: /token help
+    aliases: [endmctoken]
+permissions:
+  endmctoken.use:
+    default: true
+  endmctoken.admin:
+    default: op
