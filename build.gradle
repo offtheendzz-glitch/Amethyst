@@ -1,5 +1,4 @@
 
-
 plugins {
     id 'java'
 }
@@ -25,8 +24,12 @@ repositories {
 
 dependencies {
     compileOnly 'io.papermc.paper:paper-api:26.3.build.+'
+
     compileOnly 'me.clip:placeholderapi:2.11.6'
-    compileOnly 'com.github.MilkBowl:VaultAPI:1.7'
+
+    compileOnly('com.github.MilkBowl:VaultAPI:1.7') {
+        exclude group: 'org.bukkit', module: 'bukkit'
+    }
 }
 
 java {
@@ -43,3 +46,5 @@ tasks.withType(JavaCompile).configureEach {
 jar {
     archiveBaseName = 'ENDMC-Token-Premium'
 }
+
+
